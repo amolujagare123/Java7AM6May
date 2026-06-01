@@ -1,6 +1,6 @@
 package Inheritance.Polymorphism;
 
-public class Employee {
+public /*final*/ class Employee {
 
     int salary = 45000;
     void empWork()
@@ -8,7 +8,7 @@ public class Employee {
         System.out.println("empWork");
     }
 
-    void calculateSalary()
+    /*final*/ void calculateSalary()
     {
         System.out.println("calculateSalary Employee");
     }
