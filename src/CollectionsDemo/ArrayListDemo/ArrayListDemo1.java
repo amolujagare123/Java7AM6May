@@ -6,7 +6,7 @@ public class ArrayListDemo1 {
 
     public static void main(String[] args) {
 
-        ArrayList/*<Integer>*/ al = new ArrayList<>();
+        ArrayList /*<String> */ al = new ArrayList<>();
         al.add(12);
         al.add(22);
         al.add(13);
